@@ -1,0 +1,86 @@
+.profile-stage{padding:12px!important;border:1px solid #e9e0ef;background:linear-gradient(#f3edf9,#f9f7fb)!important}.profile-portrait{position:relative;width:210px;height:237px;margin:6px auto 0;border-radius:48%;background:radial-gradient(ellipse at 50% 65%,#e0d5f0,#f6effc 69%,transparent 70%)}.profile-portrait .puppet-svg{height:215px;margin-top:12px}.profile-portrait.shiny{box-shadow:0 0 25px #f0d5aa50}.profile-name{text-align:center;padding:8px 0 16px}.profile-name h2{font-size:24px;letter-spacing:2px;color:#826395;margin:5px}.profile-name>span{font-size:11px;display:block;color:#aa8fba;margin-top:8px}.profile-name>small{font-size:8px;display:block;color:#b1a2bb;overflow-wrap:anywhere;margin-top:8px}.profile-stage:has([data-pet-action])>.profile-portrait{display:none}.pet-profile-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;background:#e9e0f1;padding:5px;border-radius:17px;margin-bottom:14px}.pet-profile-tabs button{border:0;background:transparent;border-radius:13px;min-height:64px;color:#ac96b8;font-size:12px;font-weight:700}.pet-profile-tabs button>span{display:block;font-size:22px;line-height:1.1;margin-bottom:5px}.pet-profile-tabs [aria-selected=true]{background:#fff;color:#89669e;box-shadow:0 3px 8px #a995b921}.pet-tab-panel{padding:15px;border-radius:19px;background:#fff;text-align:left}.pet-tab-panel h3{font-size:13px;color:#957ba6;margin:18px 0 12px}.pet-tab-panel h3:first-child{margin-top:4px}.pet-rule,.care-help{font-size:11px;color:#a18bab;line-height:1.9;margin:12px 0}.care-help button{display:block;border:0;background:#f1e9f7;color:#a084b2;font-size:11px;border-radius:11px;padding:11px;margin-top:10px;width:100%;min-height:44px}.pet-title-grid,.pet-outfits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:15px 0 20px}.pet-title-grid button,.pet-outfits button{padding:15px 8px;border-radius:16px;min-height:120px;border:1px solid #e6d9ef;background:#faf7fd;color:#9574aa;font-family:inherit}.pet-title-grid span,.pet-outfits span{display:block;font-size:29px;margin-bottom:10px;color:#c4a0c8}.pet-title-grid strong,.pet-outfits strong{display:block;font-size:12px}.pet-title-grid small,.pet-outfits small{display:block;font-size:10px;line-height:1.6;color:#b39ac0;margin-top:8px}.pet-title-grid .equipped,.pet-outfits .equipped{background:#eef7ef;border-color:#b8d4bc;color:#759e7c}.pet-title-grid button:disabled,.pet-outfits button:disabled{opacity:.45}.pet-tab-panel .care-visual{height:390px!important;border-width:2px;border-radius:20px}.pet-tab-panel:has(.pet-habitat){padding:0;background:transparent}.pet-tab-panel .care-panel{margin-bottom:0}
+.word-exam .exam-card{margin-top:12px}.word-exam h2{font-size:18px;color:#8e6d9f}.test-instructions{font-size:12px;line-height:1.9;color:#9a82aa}.word-test-display{text-align:center;min-height:100px;display:grid;place-items:center;margin:15px 0}.word-test-glyph{font-size:70px;color:#8a69a4;font-weight:700}.word-test-pinyin{font-size:36px;color:#8a69a4;font-weight:700;letter-spacing:3px}.word-test-listen{font-size:16px;min-height:72px;width:100%;background:#f4eafa;border:1px solid #dfc9ed;border-radius:19px;color:#9878ac}.word-exam .answer-grid button{min-height:58px;font-size:25px}.word-exam-result{text-align:center}.result-star{display:block;font-size:50px;text-align:center;margin:10px auto 20px}.word-exam-result h2{font-size:24px}.word-exam-result>button:not(.cta),.game-result>button:not(.cta){min-height:44px;border:1px solid #ddcfe8;background:#f3edf9;border-radius:13px;color:#9b7fb0;padding:10px 15px;margin:10px auto}
+.game-scoreboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}.game-scoreboard>div{border:1px solid #e4d9ef;background:#f0e8f8;border-radius:17px;padding:14px 5px;text-align:center}.game-scoreboard>div:nth-child(2){background:#faf0df;border-color:#ebddc7}.game-scoreboard>div:nth-child(3){background:#faecf2;border-color:#efdbe5}.game-scoreboard span{display:block;font-size:10px;color:#a590b3;margin-bottom:9px}.game-scoreboard strong{font-size:28px;color:#9272a5}.game-scoreboard strong small{font-size:9px;font-weight:400;color:#b49ec1}.points-explanation{font-size:11px;line-height:1.9;color:#a48aaf}.game-tile.selected-game{outline:2px solid #b69acb;outline-offset:2px}.game-grid .game-tile{min-height:100px;padding:14px}.game-grid .game-tile small{font-size:10px;line-height:1.6}.game-round{margin:20px 0;padding:20px 15px;border:1px solid #e6dbef;border-radius:23px;background:linear-gradient(#fffcff,#f7f4fc)}.game-round h2{font-size:20px;color:#8c699f;line-height:1.5;margin:10px 0}.game-instructions{font-size:12px;line-height:1.9;color:#a086ad}.round-progress{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#ae98bd;margin-bottom:14px}.round-progress span{padding:4px 10px;background:#f0e5f6;border-radius:20px;color:#a185b1;font-size:10px}.round-word{font-size:70px;color:#9573ae;text-align:center;font-weight:700;margin:14px 0 22px}.round-puzzle{font-size:31px;letter-spacing:6px;line-height:1.8;color:#9a80ae;padding:22px 7px;background:#f2edf8;border-radius:18px;text-align:center;margin:20px 0}.round-treasure{font-size:37px;letter-spacing:15px;text-align:center;color:#cab1d8;margin:25px 0}.round-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}.round-options button{min-height:83px;border:1px solid #ddcee9;background:#fff;border-radius:16px;color:#9270a9;padding:12px 5px;cursor:pointer;font-family:inherit}.round-options button>span{display:block;font-size:35px;margin-bottom:9px}.round-options strong{font-size:25px;font-weight:700}.round-options button>span+strong{font-size:13px}.round-options button:hover:enabled{background:#f0e7f7;border-color:#c5acd9}.round-options button:disabled{opacity:.6}.tone-options{grid-template-columns:repeat(2,minmax(0,1fr))}.tone-options button{background:linear-gradient(#faf6ff,#f0e9fa);border-color:#d7c5e9;color:#ac88c9;padding:8px 15px}.tone-options button:nth-child(2){background:linear-gradient(#f3fcf6,#e8f2ed);color:#8ab19e;border-color:#c4ddce}.tone-options button:nth-child(3){background:linear-gradient(#fff9ef,#faf0dc);color:#c8a775;border-color:#e8d5b4}.tone-options button:nth-child(4){background:linear-gradient(#fff5fa,#f8eaf1);color:#c798b5;border-color:#e8cdde}.tone-options svg{width:90px;max-width:100%;height:42px;display:block;margin:0 auto 7px}.tone-options strong{font-size:23px}.game-feedback{padding:4px 10px 0;border-radius:13px;background:#f6effa;min-height:30px}.game-feedback p{font-size:12px;line-height:1.9;color:#a082b2}.round-assist-status{margin:16px 0}.round-assist-status>button{border:1px solid #e3cdb6;background:#fff0d9;color:#af8b64;border-radius:14px;min-height:48px;width:100%;font-size:12px;font-weight:700;padding:9px}.round-assist-status>button:disabled{opacity:.5;background:#f0e9f5;border-color:#e4d9ec;color:#a28daf}.round-assist .pet-assist-avatar{min-width:67px;width:67px;height:90px}.round-assist small{font-size:9px;color:#b097bd;line-height:1.7}.game-result{text-align:center}.game-result p{font-size:12px;line-height:1.9;color:#a184af}.round-match{position:relative;display:flex;justify-content:space-between;height:222px;margin:24px 0}.round-match-side{display:grid;grid-template-rows:repeat(3,70px);gap:4px;width:35%;z-index:2}.round-match-side button{min-height:70px;border:1px solid #ddcfe9;border-radius:15px;background:#fff;color:#9776ac;font-size:25px;font-weight:600;cursor:pointer}.round-match-side:nth-child(3) button{font-size:21px}.round-match-side .selected{outline:3px solid #c5abdc;outline-offset:1px}.round-match-side button.matched{border-color:#c3ddc7;background:#e8f4e6;color:#7ba182;opacity:1}.round-match-lines{position:absolute;inset:0;width:100%;height:100%;z-index:1;overflow:visible}.round-match-lines path{fill:none;stroke:#a6c6ab;stroke-width:3;stroke-linecap:round}.garden-tabs button{font-size:14px}.garden-tabs small{font-size:9px}.word-study-footer .instruction-copy{font-size:12px;color:#a38ab2}
+@media(max-width:360px){.pet-tab-panel{padding:11px}.pet-profile-tabs button{font-size:11px}.game-scoreboard span{font-size:9px}.game-scoreboard strong{font-size:23px}.game-round{padding:18px 11px}.round-puzzle{font-size:27px}.round-match-side:nth-child(3) button{font-size:18px}.garden-tabs button{font-size:12px}.garden-tabs small{font-size:8px}}
+.profile-portrait{border:3px solid #dcd1e9}.profile-portrait.rarity-2{border-color:#aecddd}.profile-portrait.rarity-3{border-color:#b1d4bb}.profile-portrait.rarity-4{border-color:#bda1d7}.profile-portrait.rarity-5{border-color:#dfc187}.profile-portrait.hidden-pet{border-style:double;border-width:6px}.profile-portrait.hidden-border-0{border-color:#9bc9cc}.profile-portrait.hidden-border-1{border-color:#e2b58c}.profile-portrait.hidden-border-2{border-color:#cc9fa4}.profile-portrait.hidden-border-3{border-color:#b7a1d0}.profile-portrait.hidden-border-4{border-color:#b4c79f}.profile-portrait.hidden-border-5{border-color:#ddb2d1}.speech-notice{position:fixed;z-index:50;bottom:94px;left:50%;transform:translateX(-50%);max-width:320px;padding:9px 16px;border:1px solid #eaddec;background:#fffcffeb;border-radius:16px;font-size:11px;color:#ad91bc;text-align:center;box-shadow:0 5px 20px #bba6c122;pointer-events:none}
+.game-card>.game-tile{width:100%}.game-unlock-note{font-size:10px;line-height:1.8;padding:3px;margin-bottom:6px}
+.parent-voice-notes{margin:15px 0;padding:10px 12px;background:#f8f4fb;border:1px solid #e9dfee;border-radius:13px}.parent-voice-notes summary{font-size:10px;color:#ac95b8;cursor:pointer}.parent-voice-notes .recognition-note{font-size:10px;line-height:1.9;color:#ad98b8;margin:10px 0}
+.game-round .game-verdict,.story-question .game-verdict{display:flex;justify-content:center;align-items:center;gap:16px;min-height:98px;padding:16px 12px;margin-top:18px;background:#f1edf8;border:1px solid #e1d5ee;border-radius:20px}.game-verdict strong{font-size:21px;color:#997aaa}.verdict-symbol,.exam-feedback .feedback-icon{display:grid;place-items:center;flex-shrink:0;width:68px;height:68px;line-height:1;border-radius:50%;font-size:47px;font-weight:900;color:#a589bd;background:#e4daf1}.game-verdict.correct{background:#edf7ee;border-color:#bcdbbf}.game-verdict.correct .verdict-symbol,.exam-feedback.correct .feedback-icon{background:#cee9d0;color:#45815a;animation:verdict-pop .35s ease-out}.game-verdict.correct strong{color:#548563}.game-verdict.wrong{background:#fff1ee;border-color:#ebc2ba}.game-verdict.wrong .verdict-symbol,.exam-feedback.wrong .feedback-icon{background:#f5d8d1;color:#be6c68;animation:verdict-shake .3s ease-out}.game-verdict.wrong strong{color:#b7726c}.exam-feedback .feedback-icon{margin:4px auto 9px}.exam-feedback.correct strong{color:#548563}.exam-feedback.wrong strong{color:#b7726c}.exam-feedback.correct>p:not(#comparison-result),.exam-feedback.wrong>p:not(#comparison-result){font-size:11px;color:#ac97b5}.round-options button,.round-match-side button,[data-word-test-answer],[data-exam-answer]{position:relative}.round-options button.assist-target,.round-match-side button.assist-target{outline:4px solid #deb24f;outline-offset:3px;background:#fff8da;box-shadow:0 0 0 8px #ffe9a144;color:#8a7134;animation:assist-frame-glow 1.8s ease-in-out infinite;opacity:1}.round-options button>.assist-paw,.round-match-side button>.assist-paw{position:absolute;right:-8px;top:-13px;display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:#ffe8aa;border:2px solid #fff9dc;font-size:19px;margin:0;line-height:1;z-index:4;box-shadow:0 3px 7px #bf974b22}.round-options button>.answer-choice-mark,.round-match-side button>.answer-choice-mark,[data-word-test-answer]>.answer-choice-mark,[data-exam-answer]>.answer-choice-mark{position:absolute;right:5px;top:4px;display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#ffffffaa;font-size:18px;font-weight:900;margin:0;line-height:1}.round-options button.choice-correct,.round-match-side button.choice-correct,[data-word-test-answer].choice-correct,[data-exam-answer].choice-correct{border:2px solid #8ebd98;background:#e3f2e4;color:#4f805b;opacity:1}.round-options button.choice-wrong,.round-match-side button.choice-wrong,[data-word-test-answer].choice-wrong,[data-exam-answer].choice-wrong{border:2px solid #d4a09a;background:#fce8e3;color:#b16964;opacity:1}.round-options button.choice-correct.assist-target{outline-color:#deb24f}.round-assist.answer-assist{padding:7px 14px;justify-content:center;gap:20px;min-height:88px;background:linear-gradient(110deg,#fff8e5,#f6edfc)}.answer-assist .assist-pointing{display:block;font-size:28px;letter-spacing:6px;color:#c2a15c}.answer-assist strong{font-size:14px;margin:4px 0;color:#ac905a}.answer-assist .pet-assist-avatar{height:80px;min-width:70px;width:70px}.round-match-side button.matched .answer-choice-mark{background:#d2e8d3;color:#64926e}.game-verdict.neutral .verdict-symbol{font-size:34px}@keyframes assist-frame-glow{50%{box-shadow:0 0 0 10px #ffe9a166,0 0 15px #efd28b55}}@keyframes verdict-pop{0%{transform:scale(.65)}65%{transform:scale(1.12)}100%{transform:scale(1)}}@keyframes verdict-shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}@media(prefers-reduced-motion:reduce){.assist-target,.verdict-symbol,.feedback-icon{animation:none!important}}
+
+.round-word-audio{display:block;margin:-10px auto 18px;min-height:44px;padding:8px 18px;border:1px solid #ddcfe9;border-radius:14px;background:#f7f0fc;color:#88649f;font:inherit;font-size:14px;cursor:pointer}
+
+.word-answer-option{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1fr 44px;gap:4px;align-items:stretch}.word-exam .answer-grid .word-option-sound{min-height:44px;font-size:20px;padding:5px;color:#8c699f;background:#f4eef9;border:1px solid #dfd1e9;border-radius:12px}.word-question-read{padding:7px 12px;min-height:44px;border:1px solid #d9c8e7;background:#f1e8f8;border-radius:12px;color:#8b69a0;font:inherit;font-size:12px}.word-voice-notice{font-size:12px;line-height:1.8;color:#9477a3}.word-voice audio{max-width:100%}.word-test-display{gap:10px}
+
+.word-answer-option.pinyin-choice{grid-template-rows:1fr}
+
+.profile-stage {
+  background: linear-gradient(170deg, #fff8f4, #f1edf9 47%, #fbf9fd) !important;
+}
+.profile-portrait {
+  width: min(240px, 76%);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin-top: 10px;
+  border-radius: 42%;
+  background:
+    radial-gradient(ellipse at 50% 87%, #8d699b24 0 20%, transparent 22%),
+    radial-gradient(circle at 23% 22%, #fff9 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 31%, #fff 0 2px, transparent 3px),
+    radial-gradient(circle at 16% 58%, #fff 0 3px, transparent 4px),
+    radial-gradient(circle at 85% 66%, #fff9 0 3px, transparent 4px),
+    radial-gradient(ellipse at 51% 48%, #fffdf5, #f2e8fa 63%, #e7def6);
+  box-shadow: inset 0 0 0 5px #ffffff70, 0 8px 16px #9e7fa417;
+  isolation: isolate;
+}
+.profile-portrait .puppet-svg {
+  display: block;
+  width: 91%;
+  height: 91%;
+  margin: 4% auto 0;
+}
+.profile-name h2 {
+  color: #674766;
+}
+.profile-name > span {
+  color: #725379;
+  font-size: 13px;
+}
+.pet-outfits button {
+  padding: 8px 8px 13px;
+}
+.pet-outfits .outfit-preview {
+  display: block;
+  max-width: 114px;
+  height: 116px;
+  margin: 0 auto 8px;
+  padding: 4px;
+  border-radius: 42%;
+  background: radial-gradient(ellipse, #fff8e9, #f5eefa 70%, transparent 72%);
+  pointer-events: none;
+}
+.pet-outfits .outfit-preview .puppet-svg {
+  filter: drop-shadow(0 3px 2px #52416a20);
+}
+.pet-tab-panel .pet-habitat {
+  background:
+    radial-gradient(circle at 26% 27%, #fffbecdb, #fff4e850 23%, transparent 48%),
+    linear-gradient(158deg, #bdb9e5 5%, #e1cee9 59%, #f9dec6 100%);
+}
+.pet-habitat .puppet-actor .puppet-svg {
+  filter: drop-shadow(0 9px 7px #59486136);
+}
+.pet-habitat .pet-speech {
+  color: #65496f;
+  background: #fffbf6ed;
+}
+.pet-habitat .habitat-caption {
+  color: #365e54;
+  font-weight: 650;
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-portrait .puppet-svg *,
+  .pet-outfits .puppet-svg *,
+  .pet-miniature .puppet-svg * {
+    animation: none !important;
+  }
+}

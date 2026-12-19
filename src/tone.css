@@ -1,0 +1,25 @@
+.tone-sky{margin:18px 0 4px;border-radius:18px;background:linear-gradient(120deg,#dfeeff,#f9e9ff);padding:14px;text-align:center;color:#8c8dbe;font-size:19px}
+.tone-sky b{display:inline-grid;place-items:center;width:58px;height:58px;margin:0 18px;border-radius:50%;background:#fff;color:#8665b9;font-size:25px;box-shadow:0 8px 15px #afa7cf77;animation:tone-float 2.5s ease-in-out infinite}
+.tone-ramp{display:grid;gap:9px;margin:14px 0}
+.tone-ramp button{display:flex;align-items:center;gap:10px;min-height:57px;width:100%;padding:7px 13px;border:2px solid #e3d9f0;border-radius:16px;background:linear-gradient(100deg,#fff9ed,#f6f0ff);color:#66577e;text-align:left;box-shadow:0 3px 0 #ddd3ef;transition:transform .2s,background .2s}
+.tone-ramp button:hover,.tone-ramp button:focus-visible{transform:translateX(6px);background:#fff4d8}
+.tone-ramp button .tone-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#e8dcff;color:#8665ba;font-size:22px;font-weight:900}
+.tone-ramp button strong{min-width:49px;font-size:25px}
+.tone-ramp button small{font-size:11px;font-weight:800}
+.tone-ramp button:nth-child(2){margin-left:6px;width:calc(100% - 6px)}
+.tone-ramp button:nth-child(3){margin-left:12px;width:calc(100% - 12px)}
+.tone-ramp button:nth-child(4){margin-left:18px;width:calc(100% - 18px)}
+.tone-ramp.tone-finish button:first-child{border-color:#8bd1ab;background:#e5f7ed;animation:tone-success .6s ease-out}
+@keyframes tone-float{50%{transform:translateY(-7px)}}
+@keyframes tone-success{50%{transform:translateX(12px) scale(1.02)}}
+@media(prefers-reduced-motion:reduce){.tone-sky b,.tone-ramp.tone-finish button:first-child{animation:none}}
+.stage-成长 .pet-orb{width:130px;height:130px;border-width:7px;border-color:#f8e5ab;box-shadow:inset -8px -10px #b697df33,0 20px 30px #8870ac66,0 0 0 8px #ffe4a466}
+.stage-成长.big .pet-orb{width:190px;height:190px}
+.stage-成长 .pet-emoji{font-size:74px}
+.stage-成长.big .pet-emoji{font-size:112px}
+.stage-守护 .pet-orb{width:140px;height:140px;border-width:8px;border-color:#f9dda1;box-shadow:inset -8px -10px #b697df33,0 20px 30px #8870ac66,0 0 0 9px #bdebd477,0 0 0 16px #ffe6a755}
+.stage-守护.big .pet-orb{width:205px;height:205px}
+.stage-守护 .pet-emoji{font-size:83px}
+.stage-守护.big .pet-emoji{font-size:122px}
+.stage-成长 .pet-orb::before,.stage-守护 .pet-orb::before{content:'✦  ✧  ✦';position:absolute;left:50%;top:-22px;transform:translateX(-50%);white-space:nowrap;color:#e8b75c;font-size:18px;text-shadow:0 2px 8px #fff}
+.stage-守护 .pet-orb::before{content:'✦  ★  ✦';top:-30px;font-size:24px;color:#e5a858}

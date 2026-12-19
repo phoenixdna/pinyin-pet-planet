@@ -1,0 +1,24 @@
+{
+  "name": "pinyin-pet-planet",
+  "version": "0.7.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite web --host 0.0.0.0",
+    "build": "node scripts/build-word-curriculum.mjs && node scripts/make-phonics-audio.mjs && node scripts/build-word-final-audio.mjs && tsc && vite build web --outDir ../dist --base ./ && node scripts/copy-speech.mjs && node scripts/make-standalone.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "smoke": "npm run build && node scripts/phonics-smoke.mjs && node scripts/noun-cues-smoke.mjs && node scripts/smoke.mjs && node scripts/pet-smoke.mjs && node scripts/training-smoke.mjs && node scripts/pet-care-smoke.mjs && node scripts/word-garden-smoke.mjs && node scripts/economy-smoke.mjs && node scripts/rounds-smoke.mjs && node scripts/answer-feedback-smoke.mjs && node scripts/single-word-exam-smoke.mjs && node scripts/lesson-progress-smoke.mjs && node scripts/wechat-audio-smoke.mjs && node scripts/word-voice-smoke.mjs && node scripts/reading-games-smoke.mjs",
+    "preview:pets": "node scripts/render-pet-preview.mjs",
+    "pets:sprites": "node scripts/build-pet-sprites.mjs",
+    "release": "npm run build && node scripts/prepare-modelscope.mjs",
+    "speech:texts": "node scripts/build-speech-bank.mjs",
+    "predev": "node scripts/copy-speech.mjs --dev"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "jsdom": "^29.1.1",
+    "pinyin-pro": "^3.29.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0"
+  }
+}

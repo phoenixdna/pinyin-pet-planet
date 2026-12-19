@@ -1,0 +1,27 @@
+.pinyin-tabs{display:flex;gap:8px;padding:6px;border-radius:19px;background:#ede7f7;margin:16px 0}
+.pinyin-tabs button{flex:1;min-height:53px;border:0;border-radius:14px;background:transparent;color:#8a7b9f;font-weight:900;font-size:16px}
+.pinyin-tabs button[aria-selected=true]{background:white;color:#7657b1;box-shadow:0 4px 10px #cfc1e577}
+.pinyin-tabs small{display:block;font-size:10px;margin-top:3px;font-weight:600}
+.pinyin-panel>.subhead{margin:18px 0 10px}
+.pinyin-panel .letter-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+.pinyin-panel .letter{min-height:49px;padding:7px 2px;font-size:23px}
+.pinyin-panel .letter small{font-size:9px;min-height:12px}
+.pinyin-panel .letter.chosen{border-color:#a68bcf;background:#efe5ff;box-shadow:0 0 0 2px #c5b2e855}
+.pinyin-lesson{margin-top:22px;padding:18px;border:1px solid #e6daf3;border-radius:25px;background:linear-gradient(140deg,#f8f1ff,#fffaed);box-shadow:0 9px 22px #d6c8e333}
+.lesson-hero{display:flex;align-items:center;gap:14px}.lesson-hero>span{font-size:46px}.lesson-hero>div{flex:1}.lesson-hero small{font-size:10px;color:#907ea5}.lesson-hero h2{font-size:49px;line-height:1.1;margin:3px 0 0;color:#7960aa;font-family:'Microsoft YaHei',sans-serif}
+.lesson-sound{min-height:54px;padding:10px;border:0;border-radius:15px;background:#886abc;color:white;font-size:12px;font-weight:800}.lesson-sound small{color:#f3e9ff;font-size:15px}
+.pinyin-lesson h3{font-size:15px;margin:23px 0 13px;color:#746087}.lesson-ruby{display:flex;align-items:flex-end;flex-wrap:wrap;gap:4px;padding-top:7px;line-height:1.7}
+.lesson-ruby ruby{font-size:23px;min-width:29px;text-align:center;ruby-position:over;color:#554762}.lesson-ruby rt{font-size:11px;font-weight:600;color:#9983ac}
+.pinyin-lesson .story-line{padding:12px 9px;margin-bottom:9px}.pinyin-lesson .sentence-audio{border:0;border-radius:10px;min-height:37px;padding:7px 10px;background:#ede5f9;color:#7d609e;font-size:11px;font-weight:800}
+.lesson-mnemonic>small{display:block;color:#9d8bac;font-size:10px;text-align:right}.symbol-chant{letter-spacing:4px;color:#a087bd;text-align:center;margin-top:7px;font-size:21px;font-weight:800}
+.lesson-examples{display:grid;grid-template-columns:1fr 1fr;gap:9px}.lesson-examples .lesson-ruby{gap:2px}.lesson-tip{padding:12px;background:#fff4d9;border-radius:12px;font-size:12px;line-height:1.8;color:#977b42;margin:12px 0}
+.pinyin-lesson .reading-status{font-size:12px;line-height:1.6;color:#8c77a4;min-height:20px}.lesson-steps{display:flex;gap:10px}.lesson-steps button{flex:1;border:0;min-height:43px;border-radius:13px;background:#e8dcf6;color:#7b609e;font-size:12px;font-weight:800}
+.audio-notes{margin-top:17px;color:#9c91ad;font-size:11px;line-height:1.8}.audio-notes summary{cursor:pointer}.audio-notes .audio-credit{font-size:10px}
+.vowel-group{font-size:12px;color:#9480aa;margin:18px 0 9px}.chant-line .symbol-chant{display:block;text-align:left;letter-spacing:2px;margin:7px 0 9px;font-size:23px;color:#8262ac}.mnemonic-variants{margin-top:13px;font-size:12px;color:#8e789f}.mnemonic-variants summary{cursor:pointer;min-height:34px}.mnemonic-variants .chant-line{margin-top:8px}
+@media(max-width:350px){.pinyin-panel .letter-grid{gap:4px}.pinyin-lesson{padding:13px}.lesson-hero{gap:9px}.lesson-hero>span{font-size:35px}.lesson-examples{grid-template-columns:1fr}}
+.noun-keyword{background:#f6eac8;border-radius:7px;padding:0 4px}.noun-focus{display:flex;gap:12px;align-items:center;justify-content:center;margin:13px 0;color:#a28aab;font-size:12px}.noun-focus ruby{font-size:24px;color:#8d70a3;text-align:center;min-width:35px}.noun-focus rt{font-size:12px}.noun-focus b{font-size:20px;color:#8c6bb2}.exam-noun-picture{text-align:center;font-size:52px;margin-top:14px}
+.noun-focus{flex-wrap:wrap}.noun-focus button{border:0;min-height:42px;padding:9px 12px;border-radius:12px;background:#e8e0f5;color:#806399;font-size:12px}
+
+.letter.studied{background:#fff0d9;border-color:#dfc18d;color:#aa804b}.letter.studied small{color:#aa804b}
+
+.pinyin-lesson button.lesson-audio-complete{background:#e2f4e6!important;border:2px solid #8dbb99!important;color:#36754a!important;box-shadow:0 2px 8px #78a88918}.pinyin-lesson .lesson-section-complete{background:#f0faf1;border-radius:14px;box-shadow:inset 0 0 0 1px #b9d9bf}
